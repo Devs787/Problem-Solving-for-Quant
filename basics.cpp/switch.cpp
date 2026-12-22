@@ -14,7 +14,7 @@ int main()
     }
     cout << endl;
     return 0;
-}
+};
 
 
 // switch statement  always give the constant and char ; not give the string and float.

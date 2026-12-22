@@ -3,7 +3,7 @@ using namespace std;
 
 int main()
 {
-  int amount;
+  int amount ;
   cout<<"Enter the amount"<<endl;
   cin>>amount;
   int Rs100 , Rs50 , Rs20 , Rs1;
