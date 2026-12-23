@@ -4,9 +4,9 @@ using namespace std ;
     int reverseNumber(int n) {
      int ans=0;
      int revnum =0;
-    while(n)  {
-    int lastdigit= n%10 ;
-    revnum=(revnum * 10) +lastdigit ;
+    while( n!=0 )  {
+    int ld= n%10 ;
+    revnum=(revnum * 10) +ld ;
     n=n/10;
 }
     return revnum ;
