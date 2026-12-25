@@ -1,0 +1,7 @@
+# Compiled binaries and build artifacts
+a.out
+*.out
+*.exe
+*.o
+*.obj
+*.dSYM/
