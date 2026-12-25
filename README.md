@@ -1,1 +1,1 @@
-# Quant
+# Problem Solving for Quant
